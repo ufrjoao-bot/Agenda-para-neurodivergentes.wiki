@@ -193,9 +193,9 @@ Lembretes:
 ### 5-Cronômetros personalizados para estudos como o pomodoro
 - "Sou universitário, curso engenharia da computação e possuo TDAH, por ser um curso complexo e com varias matérias eu tenho uma dificuldade em manter o foco, eu queria que o software tivesse a opção de estudar utilizando técnicas de estudos especificas para pessoas com dificuldade em concentração, gosto bastante de estudar utilizando a técnica pomodoro, gostaria que o sistema me oferecesse essa função."
 
-1. Critérios de Aceitação (Funcionalidades Implementadas)
+5. Critérios de Aceitação (Funcionalidades Implementadas)
 
-1.1. Modo Pomodoro Personalizável
+5.1. Modo Pomodoro Personalizável
 
 * Configurações Flexíveis:
 
@@ -207,7 +207,7 @@ Lembretes:
    * Botão de pausa emergencial (para interrupções inesperadas).
    * Opção de "pausa flexível" (o usuário define quando retornar).
 
-1.2. Integração com o Plano de Estudos
+5.2. Integração com o Plano de Estudos
 
 * Associação a Matérias:
 
@@ -221,7 +221,7 @@ Lembretes:
    * Matérias difíceis: 20min estudo + 10min pausa.
    * Matérias práticas: 30min estudo + 5min pausa.
 
-1.3. Alertas Sensoriais
+5.3. Alertas Sensoriais
 
 * Notificações Multimodais:
 
@@ -233,11 +233,11 @@ Lembretes:
 
    * Esconde todas as notificações externas durante o Pomodoro.
 
-### O sistema deve permitir cadastrar tarefas com data e hora.
+### 6-O sistema deve permitir cadastrar tarefas com data e hora.
 - "Sou usuário e apenas adicionar a tarefa por data não é o suficiente, gostaria de poder definir a data e hora limite para concluir uma tarefa"
 
-1. Critérios de Aceitação (Funcionalidades Implementadas)
-1.1. Interface de Cadastro
+6. Critérios de Aceitação (Funcionalidades Implementadas)
+6.1. Interface de Cadastro
 
 * Campos Obrigatórios:
 
@@ -249,7 +249,7 @@ Lembretes:
    * Data: Dia atual.
    * Hora: Próxima hora redonda (ex.: se agora são 14:23, sugere 15:00).
 
-1.2. Validações
+6.2. Validações
 
 * Impedir Datas Passadas:
 
@@ -259,7 +259,7 @@ Lembretes:
 
    * Máscara automática (ex.: digitar "020624" → transforma em "02/06/2024").
 
-1.3. Visualização na Agenda
+6.3. Visualização na Agenda
 * Lista Diária:
 
 Ordenar tarefas por hora (ex.:
@@ -272,14 +272,14 @@ Ordenar tarefas por hora (ex.:
 
    * Tarefas com menos de 1h para o prazo ficam em vermelho.
 
-### Interface visualmente interativa 
+### 7-Interface visualmente interativa 
 - "Como usuário com TDAH, quero que a interface reaja visualmente quando eu interajo com tarefas (toque, arraste, concluir) para ter confirmação instantânea da minha ação e manter o engajamento."
 
-1. Critérios de Aceitação (Obrigatórios)
+7. Critérios de Aceitação (Obrigatórios)
 
-1.1. Feedback por Tipo de Interação
+7.1. Feedback por Tipo de Interação
 
-1. Toque em Tarefas
+7.1.1. Toque em Tarefas
 
  * Efeito Visual:
    * Leve "afundamento" do elemento (transform: scale(0.98) em CSS).
@@ -290,7 +290,7 @@ Ordenar tarefas por hora (ex.:
    * Vibração curta (50ms) em dispositivos móveis.
    * Som discreto de clique (similar a um "toque" suave).
 
-2. Arrastar e Soltar (Drag-and-Drop)
+7.1.2. Arrastar e Soltar (Drag-and-Drop)
 
 * Durante o Arraste:
 
@@ -302,7 +302,7 @@ Ordenar tarefas por hora (ex.:
    * Animação de "encaixe" (o item se ajusta suavemente à nova posição).
    * Vibração de confirmação (100ms) em dispositivos móveis.
 
-3. Conclusão de Tarefas
+7.1.3. Conclusão de Tarefas
 * Animação:
 
    * Texto riscado progressivamente (em 500ms).
@@ -312,7 +312,7 @@ Ordenar tarefas por hora (ex.:
 
    * Som curto e positivo (ex.: um "ding" musical).
 
-4. Erros ou Ações Inválidas
+7.1.4. Erros ou Ações Inválidas
 * Visual:
 
    * Tremor lateral rápido (shake animation) + borda vermelha piscante.
@@ -321,15 +321,57 @@ Ordenar tarefas por hora (ex.:
 
    * Som de alerta baixo (ex.: "error" não estridente).
 
-5. Personalização (Opcional)
+7.1.5. Personalização (Opcional)
 * Os usuários poderão ajustar:
 
    * Intensidade dos efeitos (leve/moderado/alto).
    * Cores dos feedbacks (ex.: verde para conclusão, laranja para toque).
    * Sons/Vibração (ligar/desligar).
 
-### definir quantidade de adiamentos de tarefas 
+### 8-Definir quantidade de adiamentos de tarefas 
 - "Como usuário com TDAH, quero definir um número máximo de vezes que posso adiar uma tarefa para evitar procrastinação infinita e me manter responsável."
+
+8. Critérios de Aceitação
+8.1. Configuração do Limite de Adiamentos
+ * Escolha Global:
+
+   * Opção nas configurações para definir limite padrão (ex.: 1 a 5 adiamentos).
+   * Valor recomendado inicial: 3 adiamentos (baseado em técnicas comportamentais para TDAH).
+
+ * Personalização por Tarefa:
+
+   * Permitir definir limites individuais (ex.: tarefa crítica = 1 adiamento; tarefa flexível = 5).
+
+8.2. Feedback Visual Progressivo
+ * Contador Visível:
+
+  * Exibir mensagens como:
+
+   * *"Você adiou 2/3 vezes. Último adiamento permitido!"*
+
+ * Mudança de cor da tarefa a cada adiamento:
+
+   * 1º adiamento: Amarelo 🟡
+   * 2º adiamento: Laranja 🟠
+   * 3º adiamento: Vermelho 🔴
+
+8.3. Bloqueio Pós-Limite
+ * Restrições:
+
+  * Após atingir o limite, a tarefa:
+
+   * Não pode mais ser adiada.
+   * Exibe mensagem: "Limite atingido! Hora de concluir ou dividir em subtarefas."
+
+ * Alternativas Sugeridas:
+
+   * Opção de quebrar tarefa em subtarefas menores (se disponível no sistema).
+
+8.4. Exceções Controladas
+ * Adiamento Emergencial:
+
+   * Permitir 1 adiamento extra com justificativa obrigatória (ex.: "Estou sobrecarregado hoje").
+   * Registra no histórico para autoanálise futura.
 
 ## Autoanálise
 
