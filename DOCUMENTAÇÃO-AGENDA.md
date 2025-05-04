@@ -32,12 +32,31 @@ Uma aplicação de agenda especializada que oferecerá:
 ## Requisitos de Alto Nível
 
 ### Funcionais
-1. Priorizar tarefas por nível de urgência
+1. Priorizar tarefas por nível de urgência(alta, média, baixa)
 2. Design prático e intuitivo
 3. Sistemas de lembrete multiplataforma
 4. Gerenciador de planos de estudo
+5. Cronômetros personalizados para estudos como o pomodoro
+6. O sistema deve permitir cadastrar tarefas com data e hora.
+7. Interface visualmente interativa 
+8. definir quantidade de adiamentos de tarefas 
 
 ### Não Funcionais
+1. Tempo de resposta inferior a 2 segundos
+2. Interface acessível para pessoas com daltonismo 
+3. O sistema deve ter modo de alto contraste para usuários com sensibilidade visual
+4. O sistema utilizará alertas personalizados para pessoas com sensibilidade auditiva
+5. Emitir mais de uma notificação para a mesma tarefa
+6. Integração multiplataforma
 
+## 4 Histórias de Usuário
+
+### Priorizar tarefas por nível de urgência(alta, média, baixa)
+- Como usuário com TDAH, **eu quero** poder definir o nível de urgência das minhas tarefas para saber qual fazer primeiro.
+
+### Design Prático e Intuitivo
+- Como usuário com dislexia, eu tenho dificuldade em lidar com muitas informações ao mesmo tempo, queria utilizar um sistema com design simples e intuitivo para que eu não tenha dificuldade em aprender a utiliza-lo.
+
+### 
 
     
