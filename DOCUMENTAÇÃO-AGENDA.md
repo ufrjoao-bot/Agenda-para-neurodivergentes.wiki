@@ -1,5 +1,5 @@
 # Projeto Agenda Neurodivergentes
-## INTRODUÇÃO
+* ## INTRODUÇÃO
     Nos últimos anos a sociedade em geral começou a dar bastante atenção a doenças mentais, um assunto que está bem em alta são os neurodivergentes, mas o que é uma pessoa neurodivergente.
     
     Neurodivergentes são indivíduos cujo funcionamento neurológico ou desenvolvimento cognitivo se desvia do que é considerado típico ou padrão. Isso pode se manifestar em condições como Transtorno do Espectro Autista (TEA), dislexia e Transtorno do Déficit de Atenção com Hiperatividade (TDAH).
@@ -29,7 +29,7 @@ Uma aplicação de agenda especializada que oferecerá:
 - Quebra de tarefas complexas em subtarefas
 - Auxilio na organização de planos de estudo
 
-## Requisitos de Alto Nível
+## 3.Requisitos de Alto Nível
 
 ### Funcionais
 1. Priorizar tarefas por nível de urgência(alta, média, baixa)
@@ -51,12 +51,201 @@ Uma aplicação de agenda especializada que oferecerá:
 
 ## 4 Histórias de Usuário
 
-### Priorizar tarefas por nível de urgência(alta, média, baixa)
-- Como usuário com TDAH, **eu quero** poder definir o nível de urgência das minhas tarefas para saber qual fazer primeiro.
+### 1-Priorizar tarefas por nível de urgência(alta, média, baixa)
+- "Como usuário com TDAH, **eu quero** poder definir o nível de urgência das minhas tarefas para saber qual fazer primeiro."
 
-### Design Prático e Intuitivo
+1. Critérios de Aceitação (Funcionalidades Implementadas)
+
+1.1. Definição de Urgência
+* Opções de prioridade:
+
+    * Alta (Vermelho 🔴): Tarefas críticas (ex.: prazos curtos, compromissos inadiáveis).
+    * Média (Amarelo 🟡): Tarefas importantes, mas flexíveis (ex.: estudar para prova na próxima semana).
+    * Baixa (Verde 🟢): Tarefas sem urgência (ex.: organizar armário).
+
+* Como atribuir:
+
+    * Seleção via dropdown no cadastro/edição da tarefa.
+    * Atalho rápido (ex.: toque longo na tarefa + ícones de cores).
+
+1.2. Visualização Diferenciada
+* Cores e Ícones:
+
+   * Tarefas alta prioridade devem ter borda vermelha e ícone de exclamação (❗).
+   * Tarefas média prioridade ficam com fundo amarelo claro.
+   * Tarefas baixa prioridade têm ícone de folha (🍃) e fonte mais clara.
+
+* Ordenação Automática:
+
+   * Lista padrão exibe sempre: Alta → Média → Baixa.
+   * Opção de filtrar por prioridade (ex.: mostrar só "Altas").
+
+1.3. Integração com Outras Funcionalidades
+Lembretes:
+
+   * Tarefas altas disparam lembretes 2x mais frequentes (ex.: a cada 1h vs. 2h para médias).
+
+### 2-Design Prático e Intuitivo
 - Como usuário com dislexia, eu tenho dificuldade em lidar com muitas informações ao mesmo tempo, queria utilizar um sistema com design simples e intuitivo para que eu não tenha dificuldade em aprender a utiliza-lo.
 
-### 
+2. Critérios de Aceitação (Princípios de Design)
+2.1. Simplificação Visual
 
-    
+* Layout Limpo:
+
+    * Máximo de 3 elementos principais por tela (ex.: lista de tarefas + botão de adicionar + filtro).
+    * Espaçamento amplo entre itens (mínimo de 1.5x a altura da fonte).
+
+* Hierarquia Clara:
+    * Títulos em fontes sans-serif (ex.: Arial, Open Dyslexic).
+    * Destaque para ações primárias (ex.: botão "+" sempre fixo no canto inferior direito).
+
+2.2. Tipografia e Cores
+* Fontes Acessíveis:
+
+    * Opção de usar OpenDyslexic ou Arial (sem serifas, maior espaçamento entre letras).
+    * Tamanho padrão de fonte: 16px (ajustável até 22px).
+
+* Contraste:
+
+    * Fundo branco/bege claro com texto preto/azul escuro (taxa de contraste ≥ 4.5:1).
+    * Nenhum texto sobre imagens ou cores vibrantes.
+
+2.3. Navegação Intuitiva
+* Fluxo Linear:
+
+   * Telas com no máximo 2 níveis de profundidade (ex.: lista → detalhes da tarefa).
+   * Menu inferior fixo com ícones + rótulos textuais (ex.: 🏠 Início, 📅 Calendário).
+
+* Consistência:
+
+   * Mesma posição para ações similares em todas as telas (ex.: "Salvar" sempre no canto superior direito).
+
+### 3-Sistemas de lembrete multiplataforma
+- "Utilizo moto como meio de transporte, em dias de chuva não acho seguro sair com o meu notebook na mochila, gostaria que eu pudesse ter acesso aos meus lembretes pelo meu celular, já que é mais fácil e pratico do que ter que levar meu notebook toda vez que sair de casa."
+
+3. Critérios de Aceitação (Funcionalidades Implementadas)
+3.1. Sincronização em Tempo Real
+
+* Multiplataforma:
+
+    * Dados sincronizados automaticamente entre app mobile (Android/iOS) e versão web.
+    * Suporte a offline-first: Editar lembretes sem internet, com sincronização quando houver conexão.
+
+* Tecnologias:
+
+    * Backend: Firebase Realtime Database ou API com WebSockets para sincronização instantânea.
+    * Mobile: SQLite para armazenamento local (modo offline).
+
+3.2. Notificações Inteligentes
+* Push Notifications:
+
+    * Alertas no celular mesmo com o app em segundo plano (usando Firebase Cloud Messaging ou OneSignal).
+    * Personalização de horários (ex.: lembrete 1h antes + 10 min antes do evento).
+    * SMS para Casos Críticos:
+    * Opção de enviar lembrete via SMS (útil quando o usuário não tem internet).
+
+3.3. Design Adaptável
+* Responsividade:
+
+    * Versão mobile com UI simplificada (botões maiores, menos informações por tela).
+    * Versão web com funcionalidades extras (ex.: relatórios detalhados).
+
+### 4-Gerenciador de planos de estudo
+
+- "Como usuário portador de autismo, eu tenho muita dificuldade para organizar meus estudos. Gostaria de um aplicativo que me ajudasse a montar um plano de estudos que os horários sejam compatíveis com os meus compromissos na agenda."
+
+4. Critérios de Aceitação (Funcionalidades Implementadas)
+4.1. Integração com Agenda Existente
+* Sincronização Automática:
+
+    * Conectar com Google Calendar/Outlook para evitar conflitos de horários.
+    * Bloquear automaticamente períodos marcados como "compromissos".
+
+* Visualização Unificada:
+
+    * Mostrar compromissos e sessões de estudo na mesma linha do tempo (cores distintas).
+
+4.2. Criação de Planos de Estudo Personalizados
+* Assistente de Configuração:
+  * Passo a passo guiado para definir:
+
+    * Matérias/tópicos
+    * Dificuldade de cada assunto (⭐ Fácil a ⭐⭐⭐⭐⭐ Difícil)
+    * Horários preferenciais (manhã/tarde/noite)
+*Geração Automática:
+  * Algoritmo que distribui matérias evitando sobrecarga cognitiva:
+    * Sessões curtas (25-40 minutos)
+    * Intervalos fixos (5-15 min)
+    * Matérias difíceis nos horários de maior produtividade (configurável).
+
+4.3. Adaptação a Necessidades Específicas
+
+* Rotinas Previsíveis:
+  * Opção de repetir o mesmo horário para certas matérias (ex.: Matemática sempre às 14h).
+* Sensibilidade Sensorial:
+  * Personalizar:
+
+   * Cor de fundo das sessões
+   * Som de notificação (ou vibração apenas)
+   * Intensidade de lembretes
+
+### 5-Cronômetros personalizados para estudos como o pomodoro
+- "Sou universitário, curso engenharia da computação e possuo TDAH, por ser um curso complexo e com varias matérias eu tenho uma dificuldade em manter o foco, eu queria que o software tivesse a opção de estudar utilizando técnicas de estudos especificas para pessoas com dificuldade em concentração, gosto bastante de estudar utilizando a técnica pomodoro, gostaria que o sistema me oferecesse essa função."
+
+1. Critérios de Aceitação (Funcionalidades Implementadas)
+
+1.1. Modo Pomodoro Personalizável
+
+* Configurações Flexíveis:
+
+    * Tempo padrão: 25min estudo + 5min pausa (ajustável em incrementos de 5min).
+    * Pausas longas automáticas: 15min a cada 4 ciclos.
+
+* Controle de Fluxo:
+
+   * Botão de pausa emergencial (para interrupções inesperadas).
+   * Opção de "pausa flexível" (o usuário define quando retornar).
+
+1.2. Integração com o Plano de Estudos
+
+* Associação a Matérias:
+
+   * Vincular cada sessão Pomodoro a uma matéria específica (ex.: "Algoritmos – 2 Pomodoros").
+   * Barra de progresso por disciplina (ex.: ▰▰▱▱▱ 2/5 sessões concluídas).
+
+* Adaptação à Dificuldade:
+
+ * Sugerir tempos diferentes por matéria:
+
+   * Matérias difíceis: 20min estudo + 10min pausa.
+   * Matérias práticas: 30min estudo + 5min pausa.
+
+1.3. Alertas Sensoriais
+
+* Notificações Multimodais:
+
+   * Visual: Tela muda de cor (verde → vermelho no fim do tempo).
+   * Auditivo: Sons distintos para início/fim (configurável: campainha, natureza).
+   * Vibração (para celular).
+
+* Modo "Foco Máximo":
+
+   * Esconde todas as notificações externas durante o Pomodoro.
+
+### O sistema deve permitir cadastrar tarefas com data e hora.
+- "Sou usuário e apenas adicionar a tarefa por data não é o suficiente, gostaria de poder definir a data e hora limite para concluir uma tarefa"
+
+### Interface visualmente interativa 
+- "Como usuário com TDAH, quero que a interface reaja visualmente quando eu interajo com tarefas (toque, arraste, concluir) para ter confirmação instantânea da minha ação e manter o engajamento."
+
+### definir quantidade de adiamentos de tarefas 
+- "Como usuário com TDAH, quero definir um número máximo de vezes que posso adiar uma tarefa para evitar procrastinação infinita e me manter responsável."
+
+## Autoanálise
+
+### Compreensão do Problema
+- Ser portador de alguma neuro divergência é difícil ainda mais quando estamos no ambiente acadêmico que exige um grande foco e força de vontade, pessoas que tem essa condições acabam adquirindo outras comorbidades como depressão, ansiedade, síndrome do impostor, procrastinação e desempenho abaixo do que esperado.
+
+### Adequação para Stakeholders
+- O software auxilia neuro divergentes a organizar suas tarefas de maneira simples e intuitiva, com uma interface personalizável que se adequa a diversas limitações motoras e intelectuais. Além de auxiliar os usuários ele também auxilia familiares, terapeutas e outras pessoas que estão diretamente ligadas ao usuário principal, já que pode ser utilizado como ferramenta de auxilio em tratamentos.
