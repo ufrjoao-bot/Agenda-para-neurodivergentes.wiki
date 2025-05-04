@@ -236,8 +236,97 @@ Lembretes:
 ### O sistema deve permitir cadastrar tarefas com data e hora.
 - "Sou usuário e apenas adicionar a tarefa por data não é o suficiente, gostaria de poder definir a data e hora limite para concluir uma tarefa"
 
+1. Critérios de Aceitação (Funcionalidades Implementadas)
+1.1. Interface de Cadastro
+
+* Campos Obrigatórios:
+
+   * Data (DD/MM/AAAA) com seletor visual (date picker).
+   * Hora (HH:MM) em formato 24h ou AM/PM (configurável).
+
+* Valores Padrão:
+
+   * Data: Dia atual.
+   * Hora: Próxima hora redonda (ex.: se agora são 14:23, sugere 15:00).
+
+1.2. Validações
+
+* Impedir Datas Passadas:
+
+   * Bloquear seleção de dias/horas anteriores ao momento atual (exceto para tarefas recorrentes).
+
+* Formato Consistente:
+
+   * Máscara automática (ex.: digitar "020624" → transforma em "02/06/2024").
+
+1.3. Visualização na Agenda
+* Lista Diária:
+
+Ordenar tarefas por hora (ex.:
+
+`08:00 - Café da manhã  `
+`10:30 - Reunião com orientador  `
+`14:00 - Estudar cálculo  `
+
+* Destaque para Tarefas Urgentes:
+
+   * Tarefas com menos de 1h para o prazo ficam em vermelho.
+
 ### Interface visualmente interativa 
 - "Como usuário com TDAH, quero que a interface reaja visualmente quando eu interajo com tarefas (toque, arraste, concluir) para ter confirmação instantânea da minha ação e manter o engajamento."
+
+1. Critérios de Aceitação (Obrigatórios)
+
+1.1. Feedback por Tipo de Interação
+
+1. Toque em Tarefas
+
+ * Efeito Visual:
+   * Leve "afundamento" do elemento (transform: scale(0.98) em CSS).
+   * Mudança temporária de cor de fundo (ex.: de branco para azul claro por 200ms).
+
+ *Feedback Tátil/Sonoro (opcional):
+
+   * Vibração curta (50ms) em dispositivos móveis.
+   * Som discreto de clique (similar a um "toque" suave).
+
+2. Arrastar e Soltar (Drag-and-Drop)
+
+* Durante o Arraste:
+
+   * Sombra semitransparente seguindo o movimento do dedo/cursor.
+   * Guias visuais (linhas ou áreas destacadas) mostrando onde a tarefa pode ser solta.
+
+* Ao Soltar:
+
+   * Animação de "encaixe" (o item se ajusta suavemente à nova posição).
+   * Vibração de confirmação (100ms) em dispositivos móveis.
+
+3. Conclusão de Tarefas
+* Animação:
+
+   * Texto riscado progressivamente (em 500ms).
+   * Efeito de "confete discreto" (pequenos pontos coloridos que desaparecem rapidamente).
+
+* Feedback Sonoro:
+
+   * Som curto e positivo (ex.: um "ding" musical).
+
+4. Erros ou Ações Inválidas
+* Visual:
+
+   * Tremor lateral rápido (shake animation) + borda vermelha piscante.
+
+* Sonoro:
+
+   * Som de alerta baixo (ex.: "error" não estridente).
+
+5. Personalização (Opcional)
+* Os usuários poderão ajustar:
+
+   * Intensidade dos efeitos (leve/moderado/alto).
+   * Cores dos feedbacks (ex.: verde para conclusão, laranja para toque).
+   * Sons/Vibração (ligar/desligar).
 
 ### definir quantidade de adiamentos de tarefas 
 - "Como usuário com TDAH, quero definir um número máximo de vezes que posso adiar uma tarefa para evitar procrastinação infinita e me manter responsável."
