@@ -1,5 +1,5 @@
 ## Diagrama de Negócio
-![Diagrama de negocio](https://github.com/user-attachments/assets/08f6deac-2bed-40c4-9e00-ff3c4f4eae98)
+![uso de negocio](https://github.com/user-attachments/assets/f159334d-6e7a-44b3-9a54-54a4939bf520)
 
 [Diagrama de negocio.pdf](https://github.com/user-attachments/files/20275100/Diagrama.de.negocio.pdf)
 
