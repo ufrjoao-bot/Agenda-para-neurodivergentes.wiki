@@ -19,3 +19,9 @@ O usuário se permitir, pode compartilhar a conclusão dos eventos com o seu mé
 
 ### Acompanhar evento
 O ator secundário do negócio(terapeuta) pode acompanhar o andamento do evento, e até fazer alterações para um melhor cumprimento das rotinas.
+
+# DIAGRAMA DE ATIVIDADE
+
+![Diagrama de atividade](https://github.com/user-attachments/assets/6a70d7c0-3349-4dbe-9b7d-b5db80f964c7)
+
+
