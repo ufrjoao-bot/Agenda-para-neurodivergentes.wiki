@@ -22,8 +22,8 @@ O ator secundário do negócio(terapeuta) pode acompanhar o andamento do evento,
 
 # DIAGRAMA DE ATIVIDADE
 
+![Diagrama de atividade](https://github.com/user-attachments/assets/ccdcbac5-b6a0-4777-8ea5-647d2ce05f1a)
 
-![Diagrama de atividade](https://github.com/user-attachments/assets/0cb573b2-5f73-4386-a609-a79009b7b792)
 
 No diagrama de atividade acima é representada a inclusão de um evento na agenda, o Usuário faz o login no aplicativo, o aplicativo pede para o usuário digitar a senha, caso a senha esteja errada o sistema retorna um erro de login, se a senha estiver correta o usuário pode registrar um novo compromisso na agenda, após registrar o compromisso ele define a urgência desse compromisso (baixa, média e alta) após definir a urgência o usuário tem a opção de compartilhar esse compromisso com a psicóloga.
 
