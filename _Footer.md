@@ -22,6 +22,7 @@ O ator secundário do negócio(terapeuta) pode acompanhar o andamento do evento,
 
 # DIAGRAMA DE ATIVIDADE
 
-![Diagrama de atividade](https://github.com/user-attachments/assets/6a70d7c0-3349-4dbe-9b7d-b5db80f964c7)
+
+![Diagrama de atividade](https://github.com/user-attachments/assets/0cb573b2-5f73-4386-a609-a79009b7b792)
 
 
