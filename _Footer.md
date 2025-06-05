@@ -1,7 +1,6 @@
 ## Diagrama de Negócio
-![uso de negocio](https://github.com/user-attachments/assets/f159334d-6e7a-44b3-9a54-54a4939bf520)
 
-[Diagrama de negocio.pdf](https://github.com/user-attachments/files/20275100/Diagrama.de.negocio.pdf)
+![diagrama de atividade 2 0](https://github.com/user-attachments/assets/9670b730-4f40-4b8a-8013-f2790217c50a)
 
 No diagrama acima vemos a interação entre usuário, psicólogo através do sistema da agenda, onde o usuário consegue *registrar compromissos*, *criar planos de estudos* e definir a urgência entre baixa, média, alta.
 
