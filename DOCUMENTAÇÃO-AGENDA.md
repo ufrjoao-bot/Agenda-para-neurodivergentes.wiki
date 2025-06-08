@@ -13,13 +13,13 @@
 ## 1.Declaração do problema
 
 Pessoas com TDAH frequentemente enfrentam dificuldades para:
--Organizar tarefas diárias
--Manter o foco em atividades importantes
--Lembrar de compromissos
--Priorizar atividades
--Evitar procrastinação
--Controlar gastos financeiros
--impulsividade
+* Organizar tarefas diárias
+* Manter o foco em atividades importantes
+* Lembrar de compromissos
+* Priorizar atividades
+* Evitar procrastinação
+* Controlar gastos financeiros
+* impulsividade
 
 ## 2.Declaração da Solução
 
