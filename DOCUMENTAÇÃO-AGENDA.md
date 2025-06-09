@@ -405,8 +405,9 @@ O ator secundário do negócio(terapeuta) pode acompanhar o andamento do evento,
 
 # DIAGRAMA DE ATIVIDADE
 
-![registrar evento](https://github.com/user-attachments/assets/fbfc3179-ff5d-4b26-a449-952a2e734539)
+## Registrar evento
 
+![registrar evento](https://github.com/user-attachments/assets/fbfc3179-ff5d-4b26-a449-952a2e734539)
 
 No diagrama de atividade acima é representada a inclusão de um evento, onde o usuário cria um novo evento em sua agenda, e o psicólogo do paciente acompanha esse evento criado
 
