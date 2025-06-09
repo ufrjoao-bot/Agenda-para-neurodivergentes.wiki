@@ -413,6 +413,6 @@ No diagrama de atividade acima é representada a inclusão de um evento, onde o 
 
 ## Cancelar Evento
 
-![cancelar evento](https://github.com/user-attachments/assets/cb7c571c-3e4f-4e10-be5e-fddac34024ae)
+![cancelar evento](https://github.com/user-attachments/assets/65f5a92a-5f91-43a6-8c47-96b4d9d5c658)
 
 No diagrama de atividade acima é representado o cancelamento de um evento, onde o usuário cancela um evento e o psicólogo acompanha esse o cancelamento desse evento.
