@@ -500,3 +500,39 @@ Lida com lembretes e alertas para o usuário.
 → Cancela uma notificação agendada.
 1. +enviarNotificacao(): void
 → Envia imediatamente a notificação.
+
+# ENUMERAÇÕES
+
+### EnumNeurodivergencia
+Lista os tipos de neurodivergência disponíveis:
+
+* Autismo: String
+* TDAH: String
+* Dislexia: String
+
+-Esses valores são fixos e utilizados para padronizar o preenchimento no campo Neurodivergencia do perfil.
+
+### EnumPrioridade
+Define os níveis de prioridade de uma tarefa:
+
+* Baixa: String
+* Media: String
+* Alta: String
+
+### EnumStatus
+Define os estados possíveis de uma tarefa:
+
+* Concluido: String
+* Pendente: String
+* Cancelado: String
+
+# RELACIONAMENTOS ENTRE CLASSES
+
+* Perfil ↔ Usuario: relação 1:1
+→ Um usuário tem um perfil e vice-versa.
+
+* Perfil ↔ Agenda: relação 1 para muitos
+→ Um perfil pode ter várias tarefas na agenda.
+
+* Agenda ↔ Notificacao: relação 1 para muitos
+→ Uma tarefa pode ter várias notificações associadas.
