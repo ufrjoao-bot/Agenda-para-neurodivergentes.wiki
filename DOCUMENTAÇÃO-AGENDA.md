@@ -416,3 +416,87 @@ No diagrama de atividade acima é representada a inclusão de um evento, onde o 
 ![cancelar evento](https://github.com/user-attachments/assets/65f5a92a-5f91-43a6-8c47-96b4d9d5c658)
 
 No diagrama de atividade acima é representado o cancelamento de um evento, onde o usuário cancela um evento e o psicólogo acompanha esse o cancelamento desse evento.
+
+# Diagrama de Classes
+
+<img width="744" height="602" alt="diagrama de classe final" src="https://github.com/user-attachments/assets/7b8b920e-0533-4efc-acb1-4781268588dd" />
+
+## Usuario
+
+### Atributos:
+Email: string → Email para login.
+Senha: string → Senha para acesso.
+
+### Operações:
+1. +fazerLogin(email: String, senha: String): void
+→ Realiza a autenticação do usuário.
+1. +redefinirSenha(novaSenha: String): void
+→ Permite alterar a senha atual.
+1. +cadastrarPerfil(perfil: Perfil): void
+→ Associa um perfil ao usuário.
+1. +visualizarAgenda(): Agenda
+→ Retorna a agenda associada ao usuário.
+
+Na classe usuário os atributos são Email e senha, esses atributos são necessários para fazer o login, redefinir senha, cadastrar perfil e visualizar agenda, todos os atributos são privados. Para classe usuário é obrigatório ter a classe perfil.
+
+## Perfil
+
+Representa os dados pessoais e preferências do usuário.
+
+### Atributos:
+1. Nome: String → Nome do usuário.
+1. Idade: int → Idade do usuário.
+1. Neurodivergencia: EnumNeurodivergencia → Neurodivergência selecionada (ex: TDAH, Autismo, Dislexia).
+
+### Operações:
+1. +atualizarPerfil(nome: String, idade: int, neurodivergencia: boolean): void
+→ Atualiza os dados do perfil.
+1. +exibirInformacoes(): String
+→ Retorna uma string com as informações do perfil formatadas.
+
+Na classe perfil os atributos são Nome, Idade e Neurodivergência. Nome e idade são atributos privados, já o atributo Neurodivergência é um atributo do tipo Enumeration onde irão vir cadastradas as opções Autismo, TDAH e Dislexia para o usuário selecionar no cadastro do seu perfil. Para existir um perfil precisa existir um usuário, um perfil pode ter varias tarefas e para existir uma tarefa é obrigatório ter um perfil. As operações permitem atualizar as informações do perfil e exibir as informações do perfil.
+
+## Agenda 
+
+Representa a agenda de tarefas do usuário.
+
+### Atributos:
+1. Titulo: String → Título da tarefa.
+1. Descricao: String → Descrição da tarefa.
+1. Status: EnumStatus → Situação da tarefa (Concluído, Pendente etc).
+1. Prioridade: EnumPrioridade → Prioridade da tarefa (Alta, Média, Baixa).
+1. dataHoraInicio: DateTime → Data e hora de início da tarefa.
+1. dataHoraFim: DateTime → Data e hora de término da tarefa.
+
+### Operações:
+1. +adicionarTarefa(tarefa: tarefa): void
+→ Adiciona uma nova tarefa.
+1. +removerTarefa(titulo: String): void
+→ Remove uma tarefa com base no título.
+1. +listarTarefas(): List<tarefa>
+→ Lista todas as tarefas da agenda.
+1. +ordenarPorPrioridade(): List<Tarefa>
+→ Retorna as tarefas ordenadas por prioridade.
+1. +marcarComoConcluida(): void
+→ Marca uma tarefa como concluída.
+1. +editarTarefa(novaDescricao: String, novaData: DateTime): void
+→ Edita a descrição e a data de uma tarefa.
+1. +verificarStatus(): boolean
+→ Verifica se a tarefa está concluída ou pendente.
+
+## Notificação
+
+Lida com lembretes e alertas para o usuário.
+
+### Atributos:
+1. Mensagem: String → Conteúdo da notificação.
+1. horarioEnvio: DateTime → Quando a notificação será enviada.
+1. Tipo: String → Tipo da notificação (pode ser som, popup etc).
+
+### Operações:
+1. +agendarNotificacao(): void
+→ Agenda o envio da notificação.
+1. +cancelarNotificacao(): void
+→ Cancela uma notificação agendada.
+1. +enviarNotificacao(): void
+→ Envia imediatamente a notificação.
