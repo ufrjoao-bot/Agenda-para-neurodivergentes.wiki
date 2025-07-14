@@ -424,8 +424,8 @@ No diagrama de atividade acima é representado o cancelamento de um evento, onde
 ## Usuario
 
 ### Atributos:
-Email: string → Email para login.
-Senha: string → Senha para acesso.
+1. Email: string → Email para login.
+1. Senha: string → Senha para acesso.
 
 ### Operações:
 1. +fazerLogin(email: String, senha: String): void
