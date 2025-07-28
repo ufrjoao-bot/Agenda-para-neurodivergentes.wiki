@@ -419,7 +419,7 @@ No diagrama de atividade acima é representado o cancelamento de um evento, onde
 
 # Diagrama de Classes
 
-<img width="744" height="602" alt="diagrama de classe final" src="https://github.com/user-attachments/assets/7b8b920e-0533-4efc-acb1-4781268588dd" />
+<img width="829" height="621" alt="diagrama final" src="https://github.com/user-attachments/assets/26f89800-b8bb-4f9b-8dde-23368cee47b3" />
 
 ## Usuario
 
